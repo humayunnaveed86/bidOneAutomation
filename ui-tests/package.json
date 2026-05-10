@@ -1,0 +1,18 @@
+{
+  "name": "bidshop-ui-tests",
+  "version": "1.0.0",
+  "description": "Bidshop UI test suite – Playwright + TypeScript",
+  "type": "module",
+  "scripts": {
+    "bidOne-ui-test": "playwright test --grep \"@e2e\"",
+    "bidOne-ui-test:headed": "playwright test --headed --workers=1 --grep \"@e2e\"",
+    "bidOne-ui-test:report": "playwright show-report",
+    "format": "prettier --write ."
+  },
+  "author": "Humayun Naveed",
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^25.6.2",
+    "prettier": "^3.0.0"
+  }
+}
