@@ -1,10 +1,10 @@
 // action/bidOne/bidOne.client.ts
 
 import { getHeaders } from "./headers.js";
-import { ENV } from "../../config/env.js";
+import { BidOne } from "../../config/env.js";
 
 // All calls go to the API backend, not the UI
-const base = (ENV as any).apiBaseUrl;
+const base = BidOne.apiBaseUrl;
 
 export const apiClient = {
   // Register a new user and return their token
